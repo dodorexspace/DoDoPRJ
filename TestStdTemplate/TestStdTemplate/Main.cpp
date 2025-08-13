@@ -127,13 +127,13 @@ int main()
         return 0;
     }
 
-
+	// OH MY GOD! do know anything !!!!!!!!!!!!!!!!!!!!!!! byte!!!~!!!
     //////////////////////////////////////////////////////////////////////
     // initialize
     USER_INFO* pYoungHeeInfo = create_user_info("NUCLEAR BOMB", "NORTH korea", "KIM JUNG UN" , 20, 90);
     add_user_info_to_manager(pYoungHeeInfo);
 
-    USER_INFO* pChulSuInfo = create_user_info("Make North Great Again", "NORTH korea", "KIM JUNG UN", 30, 90);
+    USER_INFO* pChulSuInfo = create_user_info("Make South Great Again", "SOUTH korea", "YUN SUCK YUL-SUCK!", 30, 90);
     add_user_info_to_manager(pChulSuInfo);
 
     USER_INFO* pDongSeonInfo = create_user_info("Weapons", "NORTH korea", "KIM JUNG UN", 40, 90);
