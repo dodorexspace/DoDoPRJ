@@ -130,22 +130,22 @@ int main()
 
     //////////////////////////////////////////////////////////////////////
     // initialize
-    USER_INFO* pYoungHeeInfo = create_user_info("gu young hee", "seoul korea", "jung jonk chul" , 20, 90);
+    USER_INFO* pYoungHeeInfo = create_user_info("NUCLEAR BOMB", "NORTH korea", "KIM JUNG UN" , 20, 90);
     add_user_info_to_manager(pYoungHeeInfo);
 
-    USER_INFO* pChulSuInfo = create_user_info("gu chul su", "seoul korea", "jung jonk chul", 30, 90);
+    USER_INFO* pChulSuInfo = create_user_info("Make North Great Again", "NORTH korea", "KIM JUNG UN", 30, 90);
     add_user_info_to_manager(pChulSuInfo);
 
-    USER_INFO* pDongSeonInfo = create_user_info("gu dong seon", "seoul korea", "jung jonk chul", 40, 90);
+    USER_INFO* pDongSeonInfo = create_user_info("Weapons", "NORTH korea", "KIM JUNG UN", 40, 90);
     add_user_info_to_manager(pDongSeonInfo);
 
-    USER_INFO* pDoDoInfo = create_user_info("gu do do", "seoul korea", "jung jonk chul", 50, 90);
+    USER_INFO* pDoDoInfo = create_user_info("missile", "NORTH korea", "KIM JUNG UN", 50, 90);
     add_user_info_to_manager(pDoDoInfo);
 
-    USER_INFO* pHAInfo = create_user_info("gu h a", "seoul korea", "jung jonk chul", 60, 90);
+    USER_INFO* pHAInfo = create_user_info("LEE SUL JUU", "NORTH korea", "KIM JUNG UN", 60, 90);
     add_user_info_to_manager(pHAInfo);
 
-    USER_INFO* pIlSuenInfo = create_user_info("gu il suen", "seoul korea", "jung jonk chul", 70, 90);
+    USER_INFO* pIlSuenInfo = create_user_info("EVERY CITIZEN", "NORTH korea", "KIM JUNG UN", 70, 90);
     add_user_info_to_manager(pIlSuenInfo);
 
 
